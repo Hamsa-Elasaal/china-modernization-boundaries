@@ -43,7 +43,7 @@ The model-comparison code is in `china-code.R`, transcribed from the appendix of
 ## Contents
 
 - README.md — this file.
-- china-report.pdf — the full project in one file, 50 pages: the first report (34 pages) followed by part two (16 pages), in that order and with the original page numbers.
+- china-modernization-boundaries-report.pdf — the full project in one file, 50 pages: the first report (34 pages) followed by part two (16 pages), in that order and with the original page numbers.
 - china-code.R — the model-comparison code from the appendix, transcribed from the report's screenshots.
 
 ## Notes
@@ -51,7 +51,7 @@ The model-comparison code is in `china-code.R`, transcribed from the appendix of
 - No raw datasets, exam papers, lecture material, or third-party work are included in this repository.
 - Where a dataset is public, the source is named above so you can download it yourself.
 - The report is included as submitted, with the five student ID numbers on the two cover pages removed.
-- Every figure quoted above is taken from `china-report.pdf`: the odds ratios and chi-square tests come from part one, the logistic model, its fit statistics and the cutoff from part two.
+- Every figure quoted above is taken from `china-modernization-boundaries-report.pdf`: the odds ratios and chi-square tests come from part one, the logistic model, its fit statistics and the cutoff from part two.
 
 ---
 
