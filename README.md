@@ -1,3 +1,5 @@
+![Odds ratios from the stepwise logistic model, with 90% confidence intervals](<WhatsApp Image 2026-12-08 at 12.24.50 AM.jpeg>)
+
 # Modernization and Social Boundaries in China
 
 Does a highly technological society keep conservative social boundaries?
