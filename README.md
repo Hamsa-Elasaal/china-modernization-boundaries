@@ -38,7 +38,7 @@ The report's conclusion is that the boundary is held not by technology but by th
 
 ## How to run / reproduce
 
-No runnable code is included. Download the WVS Wave 7 China file, then reproduce the contingency tables, odds ratios and logistic model in R.
+The analysis code is not included. Download the WVS Wave 7 China file from the WVS website and rebuild the contingency tables, the odds ratios and the logistic model in R.
 
 ## Contents
 
