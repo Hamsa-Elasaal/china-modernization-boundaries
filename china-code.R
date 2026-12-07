@@ -1,4 +1,4 @@
-# Transcribed from the appendix of china-report.pdf (part 2, pages 14-16); these are the
+# Transcribed from the appendix of china-modernization-boundaries-report.pdf (part 2, pages 14-16); these are the
 # model-comparison codes that were run to see which specification is better.
 
 #build another model using stepwise output
