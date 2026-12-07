@@ -38,12 +38,13 @@ The report's conclusion is that the boundary is held not by technology but by th
 
 ## How to run / reproduce
 
-The analysis code is not included. Download the WVS Wave 7 China file from the WVS website and rebuild the contingency tables, the odds ratios and the logistic model in R.
+The model-comparison code is in `china-code.R`, transcribed from the appendix of part two, pages 14 to 16, where it appears as screenshots. It has not been run: download the WVS Wave 7 China file, build the variables it names, and run it in R.
 
 ## Contents
 
 - README.md — this file.
 - china-report.pdf — the full project in one file, 50 pages: the first report (34 pages) followed by part two (16 pages), in that order and with the original page numbers.
+- china-code.R — the model-comparison code from the appendix, transcribed from the report's screenshots.
 
 ## Notes
 
