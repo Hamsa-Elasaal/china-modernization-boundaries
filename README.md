@@ -1,4 +1,4 @@
-![Odds ratios from the stepwise logistic model, with 90% confidence intervals](<WhatsApp Image 2026-12-08 at 12.24.50 AM.jpeg>)
+![Odds ratios from the stepwise logistic model, with 90% confidence intervals](china-modernization-banner.jpeg)
 
 # Modernization and Social Boundaries in China
 
@@ -45,7 +45,7 @@ The model-comparison code is in `china-code.R`, transcribed from the appendix of
 ## Contents
 
 - README.md — this file.
-- `WhatsApp Image 2026-12-08 at 12.24.50 AM.jpeg` — the banner image above.
+- `china-modernization-banner.jpeg` — the banner image above.
 - china-modernization-boundaries-report.pdf — the full project in one file, 50 pages: the first report (34 pages) followed by part two (16 pages), in that order and with the original page numbers.
 - china-code.R — the model-comparison code from the appendix, transcribed from the report's screenshots.
 
